@@ -24,9 +24,9 @@ Tailwind CSS
 Follow these steps to run the project locally.
 
 1. Clone the repository
-git clone 
+git clone https://github.com/babajideainaO/amazing-stores.git
 2. Navigate into the project folder
-cd amazing-stores
+cd Frontend
 3. Install dependencies
 npm install
 4. Start the development server
